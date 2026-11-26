@@ -13,7 +13,7 @@ My first machine learning project. I used 400 made-up Abuja apartments to
 - Trained a Decision Tree to classify apartments (accuracy: 90.00%)
 - Compared different tree depths to understand overfitting
 
-## What I learned (in my own words)
+## What I learned 
 - The power of features: Adding relevant features (like generator availability and security) dramatically reduces model error and improves predictions compared to looking at size alone.
 - The danger of overfitting: Increasing tree depth makes a model look perfect on training data, but actually degrades its accuracy on new, unseen data.
 - Generalization is key: Keeping a test set completely hidden is the only reliable way to measure how well a model will perform in the real world.
